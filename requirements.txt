@@ -1,0 +1,27 @@
+# Modern Pwnagotchi AI - Development Dependencies
+# For Raspberry Pi Zero 2W (64-bit ARM)
+
+# PyTorch - Deep Learning Framework
+# Note: For Pi Zero 2W, use pip3 install torch
+torch>=2.0.0
+
+# Stable-Baselines3 - Modern RL Library (PyTorch-based)
+stable-baselines3>=2.0.0
+
+# Gymnasium - Modern OpenAI Gym (replaces gym)
+gymnasium>=0.28.0
+
+# NumPy - Numerical computing
+numpy>=1.24.0
+
+# Additional RL utilities
+tensorboard>=2.12.0  # Training visualization
+cloudpickle>=2.2.0   # Model serialization
+
+# Development tools
+pytest>=7.0.0        # Testing
+black>=23.0.0        # Code formatting
+mypy>=1.0.0          # Type checking
+
+# Optional: Hardware acceleration
+# tensorflow-lite-runtime  # For Coral TPU (if using)
